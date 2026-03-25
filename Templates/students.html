@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+    <style>
+        body {
+            background-color: #e6f2ff; /* light blue */
+            font-family: Arial;
+        }
+
+        h1 {
+            color: rgb(139, 134, 0);
+            text-align: center;
+        }
+
+        ul {
+            width: 300px;
+            margin: auto;
+            padding: 0;
+        }
+
+        li {
+            background-color: white;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 8px;
+            list-style: none;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        li:hover {
+            background-color: #cce0ff; /* hover effect */
+        }
+    </style>
+</head>
+<body>
+
+<h1>Students</h1>
+
+<ul>
+  {% for x in mystudents %}
+    <li>{{ x.name }}-{{ x.age }}-- {{ x.department }}</li>
+  {% endfor %}
+</ul>
+
+</body>
+</html>
